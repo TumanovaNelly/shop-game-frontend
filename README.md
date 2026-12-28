@@ -1,5 +1,20 @@
-# Vue 3 + Vite
+# Мастерская папы Карло: фронтенд
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Интерфейс игры на Vue. 
+- [Бэкенд](https://github.com/TumanovaNelly/shop-game-backend)
+- [Документация](https://github.com/TumanovaNelly/Papa-Karlo-game)
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Запуск
+
+Сначала запустите бэкенд на `http://127.0.0.1:8000`, затем:
+
+```bash
+npm install
+npm run dev
+```
+
+Откройте `http://localhost:5173`
+
+## Возможности
+
+Пять уровней, проверка плана по всем ограничениям, подсказка в туториале, разбор каждой недели с таблицей сравнения вашего плана и плана алгоритма.
